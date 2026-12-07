@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <bool name="profile_supported_a2dp">true</bool>
+    <integer name="a2dp_absolute_volume_initial_threshold">30</integer>
 </resources>

@@ -15,6 +15,10 @@ box on the tested TV, but the firmware contains:
    override is needed in addition to the runtime resource overlay.
 
 `settings get global bluetooth_disabled_profiles` was 0, so it was not another blocker.
+The same RRO (`overlay/res/values/config.xml`) also overrides
+`integer/a2dp_absolute_volume_initial_threshold` (default `8`, resource `0x7f040000`) to `30` so
+automatic A2DP reconnections outside the panel do not clamp volume to 8/60 on this TV's 60-step
+volume scale.
 An RRO changes the resource without replacing/re-signing the system Bluetooth APK. This is lower
 invasiveness than injecting hooks into zygote, but changes to system components still require care.
 
