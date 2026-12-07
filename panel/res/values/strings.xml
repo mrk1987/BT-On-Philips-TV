@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bluetooth Audio</string>
+
+    <string name="btn_connect">Connect Bluetooth Audio</string>
+    <string name="btn_choose">Choose audio device</string>
+    <string name="btn_disconnect">Disconnect Bluetooth Audio</string>
+    <string name="btn_pair">Pair new device</string>
+    <string name="btn_remove">Remove device</string>
+    <string name="btn_resync">Resync HDMI audio</string>
+    <string name="btn_bt_off">Turn Bluetooth off</string>
+    <string name="btn_bt_on">Turn Bluetooth on</string>
+
+    <string name="hint_panel">Volume + / - adjusts the active output.\nConnect restores your Bluetooth level.\nBACK or the mapped key closes this panel.</string>
+
+    <string name="status_bt_off">Bluetooth is off - TV speakers</string>
+    <string name="status_connected">Connected: %1$s</string>
+    <string name="status_connecting">Connecting Bluetooth Audio…</string>
+    <string name="status_disconnecting">Disconnecting Bluetooth Audio…</string>
+    <string name="status_choose_or_pair">Bluetooth is on - choose or pair a device</string>
+    <string name="status_disconnected">Disconnected: %1$s</string>
+    <string name="status_pairing">Pairing:\n%1$s…</string>
+
+    <string name="dialog_choose_title">Choose Bluetooth audio device</string>
+    <string name="dialog_scanning_title">Scanning for Bluetooth devices…</string>
+    <string name="dialog_scan_empty">No devices found</string>
+    <string name="dialog_scan_select">Select device to pair</string>
+    <string name="dialog_remove_title">Remove paired device</string>
+    <string name="dialog_rescan">Scan again</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="tag_connected">[Connected] </string>
+    <string name="device_unnamed">Device</string>
+
+    <string name="toast_bt_unavailable">Bluetooth is unavailable on this TV</string>
+    <string name="toast_bt_enable_failed">Could not enable Bluetooth</string>
+    <string name="toast_bt_switch_failed">Bluetooth could not be switched</string>
+    <string name="toast_bt_turn_on_first">Turn Bluetooth on first</string>
+    <string name="toast_bt_enabling_retry">Enabling Bluetooth… try again in a moment</string>
+    <string name="toast_no_paired_devices">No paired audio devices. Use Pair new device first.</string>
+    <string name="toast_no_devices_to_remove">No paired audio devices to remove</string>
+    <string name="toast_pair_first">Pair the audio device first</string>
+    <string name="toast_request_rejected">Request not accepted. Try again in a moment.</string>
+    <string name="toast_request_failed">Bluetooth request failed</string>
+    <string name="toast_scan_failed">Could not start Bluetooth discovery</string>
+    <string name="toast_location_permission_needed">Location permission is required to scan for Bluetooth devices</string>
+    <string name="toast_invalid_mac">Invalid Bluetooth address</string>
+    <string name="toast_pairing_started">Pairing %1$s…</string>
+    <string name="toast_paired_ok">Paired: %1$s</string>
+    <string name="toast_pairing_failed">Pairing failed (make sure the device is in pairing mode)</string>
+    <string name="toast_pairing_settings_unavailable">Pairing settings unavailable</string>
+    <string name="toast_removed_ok">Removed: %1$s</string>
+    <string name="toast_remove_failed">Could not remove device</string>
+    <string name="toast_no_connected_a2dp">No A2DP device connected</string>
+    <string name="toast_resync_ok">HDMI audio resynced</string>
+    <string name="toast_resync_failed">Audio resync failed</string>
+    <string name="toast_root_required">Root access is required for this action</string>
+</resources>

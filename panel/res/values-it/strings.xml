@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bluetooth Audio</string>
+
+    <string name="btn_connect">Connetti audio Bluetooth</string>
+    <string name="btn_choose">Scegli dispositivo audio</string>
+    <string name="btn_disconnect">Disconnetti cuffie</string>
+    <string name="btn_pair">Associa nuovo dispositivo</string>
+    <string name="btn_remove">Rimuovi dispositivo</string>
+    <string name="btn_resync">Riallinea audio HDMI</string>
+    <string name="btn_bt_off">Spegni Bluetooth</string>
+    <string name="btn_bt_on">Accendi Bluetooth</string>
+
+    <string name="hint_panel">Volume +/- regola l\'uscita attiva.\nConnetti ripristina il volume Bluetooth.\nBACK o il tasto mappato chiude il pannello.</string>
+
+    <string name="status_bt_off">Bluetooth spento</string>
+    <string name="status_connected">Connesso: %1$s</string>
+    <string name="status_connecting">Connessione in corso…</string>
+    <string name="status_disconnecting">Disconnessione in corso…</string>
+    <string name="status_choose_or_pair">Bluetooth attivo - scegli o associa un dispositivo</string>
+    <string name="status_disconnected">Disconnesso: %1$s</string>
+    <string name="status_pairing">Associazione in corso:\n%1$s…</string>
+
+    <string name="dialog_choose_title">Scegli dispositivo audio</string>
+    <string name="dialog_scanning_title">Ricerca dispositivi in corso…</string>
+    <string name="dialog_scan_empty">Nessun dispositivo trovato</string>
+    <string name="dialog_scan_select">Seleziona dispositivo da associare</string>
+    <string name="dialog_remove_title">Rimuovi associazione</string>
+    <string name="dialog_rescan">Ripeti ricerca</string>
+    <string name="dialog_cancel">Annulla</string>
+    <string name="tag_connected">[Connesso] </string>
+    <string name="device_unnamed">Dispositivo</string>
+
+    <string name="toast_bt_unavailable">Bluetooth non disponibile su questa TV</string>
+    <string name="toast_bt_enable_failed">Impossibile attivare il Bluetooth</string>
+    <string name="toast_bt_switch_failed">Impossibile cambiare stato Bluetooth</string>
+    <string name="toast_bt_turn_on_first">Attiva prima il Bluetooth</string>
+    <string name="toast_bt_enabling_retry">Attivazione Bluetooth… riprova tra un attimo</string>
+    <string name="toast_no_paired_devices">Nessun dispositivo audio associato. Usa Associa nuovo dispositivo.</string>
+    <string name="toast_no_devices_to_remove">Nessun dispositivo da rimuovere</string>
+    <string name="toast_pair_first">Associa prima il dispositivo audio</string>
+    <string name="toast_request_rejected">Richiesta non accettata, riprova tra un attimo</string>
+    <string name="toast_request_failed">Richiesta Bluetooth fallita</string>
+    <string name="toast_scan_failed">Impossibile avviare la scansione Bluetooth</string>
+    <string name="toast_location_permission_needed">Serve il permesso posizione per cercare dispositivi Bluetooth</string>
+    <string name="toast_invalid_mac">Indirizzo Bluetooth non valido</string>
+    <string name="toast_pairing_started">Associazione %1$s…</string>
+    <string name="toast_paired_ok">Associato: %1$s</string>
+    <string name="toast_pairing_failed">Associazione fallita (metti il dispositivo in pairing mode)</string>
+    <string name="toast_pairing_settings_unavailable">Schermata associazione non disponibile</string>
+    <string name="toast_removed_ok">Rimosso: %1$s</string>
+    <string name="toast_remove_failed">Rimozione fallita</string>
+    <string name="toast_no_connected_a2dp">Nessun dispositivo A2DP connesso</string>
+    <string name="toast_resync_ok">Audio HDMI riallineato</string>
+    <string name="toast_resync_failed">Riallineamento audio fallito</string>
+    <string name="toast_root_required">Serve accesso root per questa operazione</string>
+</resources>
