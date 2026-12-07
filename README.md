@@ -99,12 +99,15 @@ The TV stores speaker and A2DP music volumes separately (observed speaker 11/60,
 AVRCP mapped 40 -> 85/127 correctly. Identical numbers on speakers/headphones need not sound alike.
 Maximum Bluetooth volume was loud enough, so no amplifier or gain patch was needed.
 
-However, `Bluetooth.apk` has `a2dp_absolute_volume_initial_threshold=8`, and a reconnect dropped
-Bluetooth volume from 40 to 8. The initial panel restored 8 -> 40 while speakers stayed at 11.
-The generic panel saves a separate volume for each device and restores it when **Connect Bluetooth
-Audio** completes. A new device has no high-volume default. Volume restoration runs while the panel
-is resumed: wait for connection/restore before closing. Connections outside the panel still use the
-firmware's behavior. The global threshold was not patched.
+However, `Bluetooth.apk` has `a2dp_absolute_volume_initial_threshold=8` (resource `0x7f040000`),
+which drops Bluetooth volume from e.g. 40/60 down to 8/60 on reconnection.
+Because it is a standard integer resource in `com.android.bluetooth`, `overlay/res/values/config.xml`
+now overrides `a2dp_absolute_volume_initial_threshold` to `30` (50% of the TV's 60-step scale;
+adjustable before building the overlay) with no APK patching required.
+The panel also continues to save a separate volume per device and restore it when **Connect Bluetooth
+Audio** completes (leave the panel open until connection/restore finish; new devices keep the current
+level). With the updated overlay installed, automatic reconnections outside the panel no longer drop
+volume to 8/60.
 
 ## Mistakes and abandoned paths
 
